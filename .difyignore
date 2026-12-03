@@ -1,5 +1,7 @@
 .git
 .git/
+.gitignore
+.difyignore
 .github/
 .env*
 .venv

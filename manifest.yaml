@@ -1,4 +1,4 @@
-version: 0.0.6
+version: 0.0.7
 type: plugin
 author: acedatacloud
 name: veo
@@ -10,8 +10,8 @@ label:
 description:
   en_US: Use the Ace Data Cloud Veo APIs in Dify workflows.
   zh_Hans: 在 Dify 工作流中使用 Ace Data Cloud Veo API。
-icon: icon.jpg
-icon_dark: icon.jpg
+icon: icon.png
+icon_dark: icon.png
 tags:
   - videos
 resource:
