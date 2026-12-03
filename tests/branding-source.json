@@ -1,7 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/AceDataCloud/VeoComfyUI/739668c391c6b975d934d9a1dfee5af2cd7366d4/assets/logo-400.png",
-  "source": "Veo product navigation icon published by Google DeepMind",
-  "original_url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/nav__dm__veo__large.svg",
-  "original_sha256": "030320ed3d0d42d5b7130acf3e8a748a6a822a39ac8c260909a1d0d1aace5f29",
-  "sha256": "1b97f15e0352d93042f81fac88c310b49d48c027f9fe135297c33423758a571f"
+  "source": "Original text-based identification graphic for the Ace Data Cloud integration; not an official Google logo",
+  "generator": "tests/create_brand_icon.py",
+  "sha256": "6c9bea1887c27b42e33c89df7b57db928ab71de7b02b0152670e09f7f1eac7df"
 }

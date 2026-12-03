@@ -13,3 +13,4 @@ __pycache__/
 tests/
 pyproject.toml
 docs/
+_assets/tutorial/
