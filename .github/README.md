@@ -2,17 +2,17 @@
 
 # Veo for Dify: step-by-step guide
 
+This independent integration is published by Ace Data Cloud. It does not claim Google affiliation or endorsement.
+
 Generate a short video and retrieve its completed file. This guide takes you from your first API key to the result in a Dify Workflow. Screenshots use Dify CE 1.17.1 in English; later versions may move the same controls.
 
 [Read in Simplified Chinese](README_zh_Hans.md) · [API and pricing](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=veodify_readme_pricing)
 
 ## 1. Install the correct plugin
 
-Open [Veo by acedatacloud](https://marketplace.dify.ai/plugin/acedatacloud/veo) in Dify Marketplace. Check the author is **acedatacloud**, choose **Install**, and select your Dify workspace. In your Dify workspace, open **Integrations → Tools → Tool Plugin** and select **Veo**. Its card should say **From Marketplace**.
+Open [Veo by acedatacloud](https://marketplace.dify.ai/plugin/acedatacloud/veo) in Dify Marketplace. Check the author is **acedatacloud**, choose **Install**, and select your Dify workspace. In your Dify workspace, open **Integrations → Tools → Tool Plugin** and select **Veo by Ace Data Cloud**. Its card should say **From Marketplace**.
 
 If your Dify server cannot open Marketplace, ask its administrator to enable outbound access and plugin installation. The plugin needs HTTPS to `api.acedata.cloud`.
-
-![Installed plugin in Dify](https://raw.githubusercontent.com/AceDataCloud/VeoDify/bc7cdc93e333281d5e9f075d6d9431accfebfde3/_assets/tutorial/01-installed.png)
 
 ## 2. Get an API key with the correct access
 
@@ -30,7 +30,7 @@ Copy only the token string. Do not add `Bearer `, quotation marks, or the screen
 
 ## 3. Authorize Veo in Dify
 
-1. Open **Integrations → Tools → Tool Plugin → Veo**.
+1. Open **Integrations → Tools → Tool Plugin → Veo by Ace Data Cloud**.
 2. Click **API Key Authorization Configuration**. If an authorization already exists, click **1 Authorization** first, then the configuration button.
 3. Enter an **Authorization Name**, such as `Ace Data Cloud`, and paste the copied token into **Ace Data Cloud Bearer Token**.
 4. Choose who may use the credential and click **Save**. Never put a key in a prompt or workflow export.
@@ -43,9 +43,7 @@ Open **Studio → Create → Create from Blank → Workflow**, name it, and crea
 
 **Start → Veo Generate Video → Veo Retrieve Task → Output**.
 
-Use the **+** button to add a **Tool**, select this plugin, and choose the exact action above. Rename the generation node **Veo** and the query node **Retrieve completed task** to match the screenshots. Leave Start inputs empty for this fixed first example. Keep **Retry on Failure** off on the generation node.
-
-![Workflow connections](https://raw.githubusercontent.com/AceDataCloud/VeoDify/bc7cdc93e333281d5e9f075d6d9431accfebfde3/_assets/tutorial/03-workflow.png)
+Use the **+** button to add a **Tool**, select this plugin, and choose the exact action above. Rename the generation node **Veo** and the query node **Retrieve completed task** for the steps below. Leave Start inputs empty for this fixed first example. Keep **Retry on Failure** off on the generation node.
 
 Select **Veo Generate Video** and set these fields. Leave unmentioned optional fields empty.
 
@@ -63,13 +61,9 @@ A teal cube on a cream table, gentle camera orbit, studio lighting, no text.
 
 This is **Action** `text2video` with `veo31-fast`. Image/reference generation uses its own action and image inputs; do not fill a video ID for a fresh text-to-video request.
 
-![Fill the generation or search parameters](https://raw.githubusercontent.com/AceDataCloud/VeoDify/bc7cdc93e333281d5e9f075d6d9431accfebfde3/_assets/tutorial/03-configure.png)
-
 ## 5. Wait for the same task and map the result
 
 Select **Veo Retrieve Task**. In **Task ID**, click the variable picker (or type `/`) and choose **Veo → task_id**. It must be the output variable from the generation node, not its name typed as plain text. Set **Wait up to seconds** to `240`; leave Trace ID empty for this example.
-
-![Task ID variable binding](https://raw.githubusercontent.com/AceDataCloud/VeoDify/bc7cdc93e333281d5e9f075d6d9431accfebfde3/_assets/tutorial/04-task-id.png)
 
 Select **Output**, click **+** to add output fields, and choose the variables below from **Retrieve completed task**:
 
@@ -99,9 +93,7 @@ A completed result has this shape (the URL below illustrates the field; use your
 }
 ```
 
-![Actual completed Dify result](https://raw.githubusercontent.com/AceDataCloud/VeoDify/bc7cdc93e333281d5e9f075d6d9431accfebfde3/_assets/tutorial/06-result.png)
-
-Actual run example; your task ID and media URL will differ.
+Your task ID and media URL will differ from the example.
 
 ## Troubleshooting
 
