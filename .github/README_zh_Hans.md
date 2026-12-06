@@ -1,18 +1,16 @@
 <!-- Generated from readme/README_zh_Hans.md by AceDataCloud/Index plans/plugin-readme-audit/render_channel_readmes.py. -->
 
-# Veo Dify 插件：手把手教程
-
-> **版本提示：**以下是当前源码包的显示名。已发布的旧市场版及历史截图可能仍显示旧名称；安装时请核对作者 `acedatacloud`。
+# Veo Dify 插件
 
 这是由 Ace Data Cloud 发布的独立集成，不声称与 Google 存在关联或获得其背书。
 
-生成一段短视频并取得完成后的文件。从获取 Key 开始，按下面步骤在 Dify 中看到第一次结果。截图来自 Dify CE 1.17.1 英文界面；新版本可能调整菜单位置。
+生成一段短视频并取得完成后的文件。
 
 [English](README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen)
 
-## 1. 安装正确的插件
+## 1. 安装插件
 
-打开 [Veo 市场页](https://marketplace.dify.ai/plugin/acedatacloud/veo)，确认作者是 **acedatacloud**，点击 **Install（安装）**并选择你的 Dify 工作区。回到 Dify，进入 **Integrations（集成）→ Tools（工具）→ Tool Plugin（工具插件）**，找到 **Veo**，卡片应显示 **From Marketplace**。
+在 Dify Marketplace 打开 [Veo](https://marketplace.dify.ai/plugin/acedatacloud/veo)，点击 **Install（安装）**并选择工作区。在 Dify 中打开 **Integrations → Tools → Tool Plugin → Veo**。
 
 如果无法访问市场，请让 Dify 管理员检查安装权限和网络；插件需要能通过 HTTPS 连接 `api.acedata.cloud`。
 
