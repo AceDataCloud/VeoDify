@@ -1,12 +1,12 @@
-version: 0.0.7
+version: 0.0.8
 type: plugin
 author: acedatacloud
 name: veo
 label:
-  en_US: Veo by Ace Data Cloud
-  zh_Hans: Veo（Ace Data Cloud）
-  ja_JP: Veo by Ace Data Cloud
-  pt_BR: Veo por Ace Data Cloud
+  en_US: Veo
+  zh_Hans: Veo
+  ja_JP: Veo
+  pt_BR: Veo
 description:
   en_US: Independent Ace Data Cloud integration for Veo. No Google affiliation or endorsement is claimed.
   zh_Hans: Ace Data Cloud 的 Veo 独立集成；不声称与 Google 存在关联或获得其背书。
