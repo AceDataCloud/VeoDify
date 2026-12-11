@@ -1,4 +1,4 @@
-version: 0.1.4
+version: 0.1.5
 type: plugin
 author: acedatacloud
 name: veo
@@ -10,8 +10,8 @@ label:
 description:
   en_US: Independent Ace Data Cloud integration for Veo. No Google affiliation or endorsement is claimed.
   zh_Hans: Ace Data Cloud 的 Veo 独立集成；不声称与 Google 存在关联或获得其背书。
-icon: icon.png
-icon_dark: icon.png
+icon: icon.jpg
+icon_dark: icon.jpg
 tags:
   - videos
 resource:

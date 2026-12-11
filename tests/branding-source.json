@@ -1,5 +1,6 @@
 {
-  "source": "Original text-based identification graphic for the Ace Data Cloud integration; not an official Google logo",
-  "generator": "tests/create_brand_icon.py",
-  "sha256": "6c9bea1887c27b42e33c89df7b57db928ab71de7b02b0152670e09f7f1eac7df"
+  "source": "Product artwork used in Nexior",
+  "asset_url": "https://cdn.acedata.cloud/8nxyy9.jpg",
+  "reference": "https://github.com/AceDataCloud/Nexior/blob/a03fd7c5b00b1a063eb5676c30ce1fbd54f60865/src/constants/veo.ts",
+  "sha256": "26bf44b131bf91b6e7b4ce1df82925346b7e850583d8f5fa8f449d4350fd5af8"
 }
